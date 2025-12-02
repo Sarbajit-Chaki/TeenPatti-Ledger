@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Betting Tracker App
 
-## Getting Started
+A minimal, dark-themed **multiplayer betting tracker** built with React. The app allows players to join a round, place bets, update balances, and automatically doubles the minimum bet after every complete betting cycle.
 
-First, run the development server:
+---
+
+## 🚀 Features
+
+* **Add Players** with starting balances
+* **Track Bets** for each player
+* **Automatic 2× Min Bet Increase** after every round
+* **Live Balance Table** showing each player's remaining amount
+* **Total Pot Calculation** each round
+* **Dark, Minimal UI** consistent across components
+
+---
+
+## 🧠 How It Works
+
+### 1. Add Players
+
+Enter player names and balances to initialize the game.
+
+### 2. Place Bets
+
+Each player places their bet. The app updates the total pot and deducts the amount from their balance.
+
+### 3. Auto Min-Bet Doubling
+
+When all players have placed their bets for a round, the **minimum bet required automatically becomes 2×** for the next player's turn.
+
+### 4. Track Balances
+
+Balances update in real time in a clean, minimalist table.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Next.js**
+* **JavaScript (ES6+)**
+* **Custom CSS / Tailwind**
+
+---
+
+## 📦 Installation
+
+Clone the repo:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/your-repo/betting-tracker.git
+cd betting-tracker
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Install dependencies:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Run the development server:
 
-## Learn More
+```bash
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 To-Do (Future Enhancements)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Add **winner selection**
+* Add **round history**
+* Implement **themes** (dark/light toggle)
+* Add **animations** for pot updates
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📄 License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is for personal/educational use and is not intended for real-money gambling.
+
+---
+
+## ⭐ Support the Project
+
+If this project helped you, consider giving it a star on GitHub!
+
+---
+
+Made with ❤️ by Sarbajit Chaki
